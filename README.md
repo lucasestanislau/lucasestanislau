@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Lucas Vidoto Estanislau
+# 👋 Hi, I'm Lucas Vidoto
 
 ### Java & Full Stack Software Engineer
 
